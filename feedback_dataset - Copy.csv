@@ -1,0 +1,101 @@
+event_id,event_name,student_id,rating,feedback_text,date,department
+E104,Entrepreneurship Seminar,S173,4,"Everything was well planned, Food was bad",2025-06-25,ECE
+E101,Tech Fest 2025,S983,1,"Food was delicious, Technical issues during event",2025-05-30,CSE
+E104,Entrepreneurship Seminar,S409,4,"Venue was comfortable, Sessions started late",2025-08-31,EE
+E104,Entrepreneurship Seminar,S751,2,Great speakers,2025-03-28,ECE
+E101,Tech Fest 2025,S960,2,Food was delicious,2025-05-20,EE
+E104,Entrepreneurship Seminar,S871,2,"Workshops were amazing, Too noisy",2025-06-18,EE
+E101,Tech Fest 2025,S365,1,"Venue was comfortable, Schedule was confusing",2025-06-19,EE
+E102,Culture Night,S629,5,Workshops were amazing,2025-04-09,EE
+E105,Sports Meet 2025,S339,4,"Food was delicious, Venue was small",2025-07-28,MBA
+E105,Sports Meet 2025,S927,2,"Activities were engaging, Too noisy",2025-08-21,MBA
+E101,Tech Fest 2025,S436,3,"Food was delicious, Crowd management was poor",2025-05-24,ECE
+E104,Entrepreneurship Seminar,S169,3,Loved the organization,2025-08-25,MBA
+E105,Sports Meet 2025,S299,3,"Activities were engaging, Venue was small",2025-08-25,IT
+E103,Workshop on AI,S931,4,Workshops were amazing,2025-07-28,MBA
+E102,Culture Night,S608,1,Enjoyed the event,2025-09-06,IT
+E103,Workshop on AI,S244,5,Activities were engaging,2025-03-28,CSE
+E105,Sports Meet 2025,S586,5,"Loved the organization, Schedule was confusing",2025-04-18,ECE
+E105,Sports Meet 2025,S935,4,"Activities were engaging, Venue was small",2025-08-12,CE
+E101,Tech Fest 2025,S174,3,Enjoyed the event,2025-03-28,MBA
+E103,Workshop on AI,S727,3,"Great speakers, Schedule was confusing",2025-06-17,MBA
+E104,Entrepreneurship Seminar,S442,3,"Great speakers, Crowd management was poor",2025-06-14,CE
+E103,Workshop on AI,S591,3,Loved the organization,2025-03-31,CE
+E101,Tech Fest 2025,S858,3,Food was delicious,2025-07-31,ME
+E104,Entrepreneurship Seminar,S157,4,Loved the organization,2025-05-28,IT
+E105,Sports Meet 2025,S679,4,"Workshops were amazing, Workshops were boring",2025-08-05,ECE
+E105,Sports Meet 2025,S887,1,"Everything was well planned, Venue was small",2025-08-01,ECE
+E104,Entrepreneurship Seminar,S704,1,"Loved the organization, Venue was small",2025-06-04,MBA
+E105,Sports Meet 2025,S660,4,Food was delicious,2025-05-04,ECE
+E101,Tech Fest 2025,S153,5,"Enjoyed the event, Sessions started late",2025-03-31,ECE
+E102,Culture Night,S975,4,"Enjoyed the event, Sessions started late",2025-06-19,MBA
+E104,Entrepreneurship Seminar,S711,1,"Enjoyed the event, Venue was small",2025-07-06,ME
+E103,Workshop on AI,S988,1,"Loved the organization, Food was bad",2025-07-14,EE
+E102,Culture Night,S772,2,Great speakers,2025-07-05,IT
+E102,Culture Night,S825,5,"Venue was comfortable, Workshops were boring",2025-09-07,MBA
+E104,Entrepreneurship Seminar,S967,1,Everything was well planned,2025-05-25,EE
+E102,Culture Night,S685,3,Everything was well planned,2025-07-23,EE
+E102,Culture Night,S655,1,"Enjoyed the event, Technical issues during event",2025-09-06,MBA
+E101,Tech Fest 2025,S886,5,Loved the organization,2025-08-28,CE
+E105,Sports Meet 2025,S964,3,"Great speakers, Too noisy",2025-06-10,IT
+E104,Entrepreneurship Seminar,S682,2,"Venue was comfortable, Venue was small",2025-05-12,IT
+E103,Workshop on AI,S741,3,"Activities were engaging, Schedule was confusing",2025-08-26,ME
+E105,Sports Meet 2025,S158,2,Great speakers,2025-07-15,IT
+E105,Sports Meet 2025,S192,2,"Venue was comfortable, Food was bad",2025-05-09,MBA
+E105,Sports Meet 2025,S953,1,Everything was well planned,2025-06-30,ECE
+E104,Entrepreneurship Seminar,S422,1,"Workshops were amazing, Food was bad",2025-05-19,IT
+E101,Tech Fest 2025,S445,4,"Everything was well planned, Crowd management was poor",2025-07-04,CE
+E103,Workshop on AI,S649,3,Activities were engaging,2025-07-08,ME
+E101,Tech Fest 2025,S841,3,Everything was well planned,2025-06-10,IT
+E103,Workshop on AI,S395,3,Loved the organization,2025-06-03,IT
+E105,Sports Meet 2025,S952,2,"Food was delicious, Food was bad",2025-04-07,CSE
+E104,Entrepreneurship Seminar,S998,4,"Workshops were amazing, Crowd management was poor",2025-03-29,CE
+E102,Culture Night,S841,1,Activities were engaging,2025-07-21,ME
+E104,Entrepreneurship Seminar,S782,1,Workshops were amazing,2025-07-27,EE
+E105,Sports Meet 2025,S740,2,"Activities were engaging, Schedule was confusing",2025-08-03,EE
+E101,Tech Fest 2025,S358,4,"Loved the organization, Crowd management was poor",2025-05-19,ME
+E102,Culture Night,S432,1,Workshops were amazing,2025-05-11,CE
+E103,Workshop on AI,S673,5,"Everything was well planned, Technical issues during event",2025-08-12,ME
+E103,Workshop on AI,S472,2,"Food was delicious, Schedule was confusing",2025-07-31,ECE
+E101,Tech Fest 2025,S146,3,"Food was delicious, Sessions started late",2025-06-21,MBA
+E101,Tech Fest 2025,S760,2,Activities were engaging,2025-05-14,MBA
+E102,Culture Night,S202,3,"Enjoyed the event, Sessions started late",2025-08-23,ME
+E103,Workshop on AI,S150,4,Venue was comfortable,2025-04-22,MBA
+E102,Culture Night,S142,3,"Loved the organization, Venue was small",2025-05-11,ECE
+E104,Entrepreneurship Seminar,S424,2,Great speakers,2025-05-09,ME
+E104,Entrepreneurship Seminar,S883,2,Workshops were amazing,2025-04-20,CSE
+E103,Workshop on AI,S867,5,Enjoyed the event,2025-07-17,CE
+E101,Tech Fest 2025,S495,5,"Food was delicious, Schedule was confusing",2025-08-29,IT
+E105,Sports Meet 2025,S374,2,Loved the organization,2025-05-30,CSE
+E105,Sports Meet 2025,S324,1,"Loved the organization, Technical issues during event",2025-08-17,CSE
+E101,Tech Fest 2025,S806,5,"Food was delicious, Too noisy",2025-03-17,IT
+E103,Workshop on AI,S614,5,Everything was well planned,2025-09-03,MBA
+E105,Sports Meet 2025,S307,5,Enjoyed the event,2025-06-15,CE
+E103,Workshop on AI,S757,3,Everything was well planned,2025-04-28,MBA
+E102,Culture Night,S590,3,"Loved the organization, Schedule was confusing",2025-07-06,MBA
+E103,Workshop on AI,S695,3,"Great speakers, Schedule was confusing",2025-08-06,CE
+E103,Workshop on AI,S984,1,Workshops were amazing,2025-09-03,IT
+E105,Sports Meet 2025,S693,3,"Great speakers, Venue was small",2025-05-07,CSE
+E101,Tech Fest 2025,S432,1,"Loved the organization, Schedule was confusing",2025-07-19,CSE
+E104,Entrepreneurship Seminar,S537,3,Loved the organization,2025-06-05,IT
+E105,Sports Meet 2025,S706,5,Activities were engaging,2025-06-17,MBA
+E102,Culture Night,S820,1,Activities were engaging,2025-07-20,CE
+E104,Entrepreneurship Seminar,S573,1,Enjoyed the event,2025-07-14,ECE
+E105,Sports Meet 2025,S630,4,"Venue was comfortable, Sessions started late",2025-07-10,EE
+E102,Culture Night,S650,3,Venue was comfortable,2025-08-28,ECE
+E104,Entrepreneurship Seminar,S657,2,Activities were engaging,2025-07-12,CSE
+E105,Sports Meet 2025,S226,1,Loved the organization,2025-06-23,IT
+E102,Culture Night,S945,4,Venue was comfortable,2025-08-05,ECE
+E103,Workshop on AI,S258,3,"Everything was well planned, Workshops were boring",2025-06-29,CSE
+E103,Workshop on AI,S594,1,Loved the organization,2025-08-01,ECE
+E101,Tech Fest 2025,S548,5,Workshops were amazing,2025-09-06,MBA
+E105,Sports Meet 2025,S664,5,"Great speakers, Food was bad",2025-09-05,CE
+E102,Culture Night,S582,1,Everything was well planned,2025-05-20,ECE
+E103,Workshop on AI,S471,5,"Great speakers, Schedule was confusing",2025-08-04,EE
+E103,Workshop on AI,S518,5,"Activities were engaging, Sessions started late",2025-04-27,ECE
+E101,Tech Fest 2025,S360,3,"Venue was comfortable, Sessions started late",2025-07-26,IT
+E102,Culture Night,S278,2,"Everything was well planned, Technical issues during event",2025-03-14,IT
+E103,Workshop on AI,S778,4,"Everything was well planned, Schedule was confusing",2025-06-30,ECE
+E103,Workshop on AI,S254,2,Enjoyed the event,2025-08-23,ECE
+E105,Sports Meet 2025,S599,4,"Workshops were amazing, Technical issues during event",2025-06-10,MBA
+E102,Culture Night,S296,5,Enjoyed the event,2025-07-03,CSE
